@@ -1,0 +1,14 @@
+[
+  {
+    "id": "4",
+    "title": "Formal formal formal",
+    "body": "Every day someone is formally verifying something new. Everyone wants to formally prove their math, GPU kernel, ASIC design, [tic tac toe](https://github.com/matheconlib/matheconlib/pull/317), [DOOM](https://github.com/alaskahoffman/leandoom), who knows what next.\n\nFormal verification was in a very different place not so long ago; in hardware, FPV was mostly the job of a small group of people with PhDs and textbooks on their desks who would bring you bugs that were occasionally chip killers, sometimes super out there, sometimes pedantic. But that's not to say they weren't helpful, these teams definitely still helped catch bugs. Formal just wasn't enough to catch everything quickly enough on its own, which is one of the reasons why we still have functional verification and value it so much. With LLMs we have a much easier way to generate lemmas as long as there exists a well written, up-to-date spec, and their text-based reasoning is already very good at taking the spec and spitting out the proofs. \n\nThe other thing LLMs have helped commoditize is the generation of lower and lower level code. We went from generating SQL queries and python scripts to CUDA and assembly pretty quick. Even though LLMs are mostly trained on these more popular languages, we've seen with Lean that labs will put their models through RL hell if they can be taught to produce useful code no matter the language. Hardware, though, notoriously suffers from inertia, and programming model/ISA abstractions are a big part of what resists change. We are watching the \"software moat\" dying as we speak, so I don't see the issue of binary incompatibility etc. being an obstacle given enough time.\n\nI think the combination of these should lead to a lot of changes in hardware design. Here are some of them:\n\n1. Revive things like dataflow and spatial architectures, VLIW, die area taken from speculative logic and given to datapath\n2. Increasingly SW-managed scratchpads\n3. ISA models like ARM ASL will be demanded of anyone's new chip\n4. Very significant compression of tapeout timelines",
+    "date": "2026-12-04T20:14:45Z"
+  },
+  {
+    "id": "1",
+    "title": "hello world ",
+    "body": "hi",
+    "date": "2026-07-25T22:33:22Z"
+  }
+]
